@@ -1,15 +1,14 @@
-# 🎓 Student Management System
-### Week 6 Final Python Project — Complete Application
+#  Student Management System
 
 ---
 
-## 📋 Overview
+##  Overview
 
 A full-featured **Student Management System** built with Python, Tkinter GUI, OOP design, and JSON data persistence. Meets all Week 6 requirements.
 
 ---
 
-## 🗂 Project Structure
+##  Project Structure
 
 ```
 student_management_system/
@@ -26,7 +25,7 @@ student_management_system/
 
 ---
 
-## ✅ Features
+##  Features
 
 | Feature | Description |
 |---|---|
@@ -43,7 +42,7 @@ student_management_system/
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 # Navigate to project folder
@@ -57,7 +56,7 @@ python main.py
 
 ---
 
-## 🏗 OOP Design
+##  OOP Design
 
 ### `Student` (models/student.py)
 - Stores all student data fields
@@ -70,7 +69,7 @@ python main.py
 
 ---
 
-## 🎨 GUI Components
+##  GUI Components
 
 - **Sidebar** — Navigation with dashboard, students, enroll, stats
 - **Top Bar** — Page title + real-time search
@@ -83,7 +82,7 @@ python main.py
 
 ---
 
-## 📦 Data Storage (JSON)
+##  Data Storage (JSON)
 
 All student data is stored in `data/students.json`:
 
@@ -107,7 +106,7 @@ All student data is stored in `data/students.json`:
 
 ---
 
-## 🧪 Input Validation Rules
+##  Input Validation Rules
 
 - Name, Student ID, Email, Phone, Course, Status → **required**
 - Email → valid format (e.g. user@domain.com)
@@ -118,6 +117,4 @@ All student data is stored in `data/students.json`:
 
 ---
 
-## 👤 Author
-
-Built for Week 6 Final Python Project submission.
+##  Author : Adnan Qureshi
